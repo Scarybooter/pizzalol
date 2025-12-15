@@ -1,0 +1,23 @@
+{
+    "name": "scarybooter/pizzapp",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Sanya",
+            "email": "Nevzlomaech.limonchik@mail.ru"
+        }
+    ],
+    "repositories": [
+        {
+            "type": "path",
+            "url": "./pizzaplex"
+        }
+    ],
+    "require": {
+        "scarybooter/pizzaplex": "^1.0"
+    }
+}
